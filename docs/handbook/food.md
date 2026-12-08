@@ -20,7 +20,7 @@ Coffee and tea are not served, and they are not permitted anywhere on the premis
 - Caffeine increases stomach acid and can irritate the digestive lining, which interferes with gut healing on a prescribed diet.
 - Tea and coffee are habit-forming. Guests are asked to stop them 3 to 4 days before arrival, so withdrawal symptoms, including headaches, do not begin during detox.
 
-Plain warm water is the ordinary hot drink. A caffeine-free herbal infusion is served when the doctor prescribes one; the 08:00 herbal drink is that infusion. Juices are only the herbal juice, fruit juice, and vegetable juice on the timetable below.
+Plain warm water is the ordinary hot drink. A caffeine-free herbal infusion is served when the doctor prescribes one. The drinks of the day are only the herbal elixir, wellness drink, fresh fruit elixir and vegetable detox elixir on the timetable below, all served at the juice cart on the First Floor.
 
 Bringing tea or coffee onto the premises may result in discharge without refund.
 
@@ -30,11 +30,11 @@ This is the only statement of the tea and coffee rule. Link here. Do not copy it
 
 | Time | Meal |
 | --- | --- |
-| 07:00 AM | Herbal juice |
-| 08:00 AM | Herbal drink |
-| 11:00 AM – 12:00 PM | Lunch |
-| 01:30 PM | Fruit juice |
-| 05:00 PM – 06:00 PM | Dinner |
-| 07:30 PM | Vegetable juice |
+| 07:00 AM | Herbal elixir |
+| 07:30 AM | Wellness drink |
+| 11:00 AM – 12:00 PM | Healing diet (lunch), Harvest Waterfront Restaurant, Second Floor |
+| 01:00 PM | Fresh fruit elixir |
+| 05:00 PM – 06:00 PM | Healing diet (dinner), Harvest Waterfront Restaurant, Second Floor |
+| 08:00 PM | Vegetable detox elixir |
 
 These sit inside the full [daily routine](stay.md#daily-routine). For the outside-food and prohibited-items rules, see [section 13](policies.md#section-13).

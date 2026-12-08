@@ -24,27 +24,31 @@ Part of the [property handbook](../handbook.txt).
 
 ### Daily routine
 
-Every guest follows this daily routine. The doctor prescribes which treatments fill the morning and afternoon slots, and the diet within each meal.
+Every guest follows this daily routine, from the Shantara Wellness Routine card (updated December 2026, at Dr Bahja's request). The doctor prescribes which treatments fill the morning and afternoon therapy sessions, and the diet within each meal. The card leaves 07:00 PM – 07:30 PM blank; that half hour is free time.
 
-| Time | Routine |
-| --- | --- |
-| 05:00 AM | Wake up |
-| 05:30 AM | Kriyas |
-| 06:00 AM – 07:00 AM | Yoga |
-| 07:00 AM | Herbal juice |
-| 07:00 AM – 08:00 AM | Reflexology, or mud or grass walking |
-| 08:00 AM | Herbal drink |
-| 08:00 AM – 11:00 AM | Morning treatments |
-| 11:00 AM – 12:00 PM | Lunch |
-| 12:00 PM – 01:00 PM | Doctor visit |
-| 01:30 PM | Fruit juice |
-| 02:00 PM – 05:00 PM | Afternoon treatments |
-| 05:00 PM – 06:00 PM | Dinner |
-| 06:00 PM – 06:30 PM | Health talk |
-| 07:00 PM – 07:30 PM | Social gathering |
-| 07:30 PM | Vegetable juice |
-| 07:30 PM – 08:00 PM | Meditation |
-| 09:00 PM | Sleep |
+| Time | Routine | Location |
+| --- | --- | --- |
+| 05:00 AM | Awakening hour | Guest room |
+| 05:30 AM – 06:00 AM | Cleansing rituals (kriyas) | Guest room |
+| 06:00 AM – 07:00 AM | Yoga & mindful movement | Yoga Pavilion, First Floor |
+| 07:00 AM | Herbal elixir | Juice cart, First Floor |
+| 07:00 AM – 07:30 AM | Nature walk: reflexology path, mud or grass walk, or cycling | Outdoor Wellness Trail |
+| 07:30 AM | Wellness drink | Juice cart, First Floor |
+| 08:00 AM – 11:00 AM | Healing therapies, morning session | Wellness Lounge (male), Second Floor; Wellness Lounge (female), Third Floor; Therapy Lounge, First Floor; Recovery Lounge, Third Floor / Fifth Floor |
+| 11:00 AM – 12:00 PM | Healing diet (lunch) | Harvest Waterfront Restaurant, Second Floor |
+| 12:00 PM – 01:00 PM | Medical progress review | Guest room |
+| 01:00 PM | Fresh fruit elixir | Juice cart, First Floor |
+| 01:00 PM – 02:00 PM | Wellness insights: health talks | Yoga Pavilion, First Floor |
+| 02:00 PM – 05:00 PM | Healing therapies, afternoon session | The same four lounges as the morning |
+| 05:00 PM – 06:00 PM | Healing diet (dinner) | Harvest Waterfront Restaurant, Second Floor |
+| 06:00 PM – 07:00 PM | Nature walk: reflexology path, mud or grass walk, or cycling | Outdoor Wellness Trail |
+| 07:00 PM – 07:30 PM | Free time | |
+| 07:30 PM – 08:00 PM | Guided meditation | Yoga Pavilion, First Floor |
+| 08:00 PM | Vegetable detox elixir | Juice cart, First Floor |
+| 08:00 PM – 09:00 PM | Night guest wellness check | Guest room |
+| 09:00 PM | Rest & recovery | Guest room |
+
+The social gathering and the evening personal time of the earlier routine are no longer part of the day.
 
 ### Airport and railway station transfer
 
