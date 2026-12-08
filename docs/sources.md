@@ -16,7 +16,7 @@ The original brand pack lives in `uploads/`. Claude Design read it, curated what
 | `uploads/Pattern Single Tile.png` | Single rosette motif | `assets/pattern-motif.png`: ornament only, never tiled |
 | `uploads/Pattern Seamless_SCALE ACCORDINGLY.png` | Seamless repeat | Measured; `assets/pattern-unit.png` is the 530×530 cell |
 | `uploads/pattern LOW Q White/Black.png` | Low-resolution pattern proofs | Reference only |
-| `uploads/DiodrumCyrillic-*.ttf` | Six weights | `assets/fonts/` as shipped |
+| `uploads/DiodrumCyrillic-*.ttf` | Six weights | `assets/fonts/` as shipped, plus a lossless WOFF2 of each for browsers (`tokens/fonts.css` lists WOFF2 first). Share images (satori) keep the TTF. |
 
 On this machine the pack was about **575MB**, almost all of it the raw `TRD` frames.
 
