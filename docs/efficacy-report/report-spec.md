@@ -115,7 +115,7 @@ The first edition is meant to cover the past 3 months of clinical data. The hand
 - All current medications are declared again at admission. Self-medication during the stay is prohibited. Ongoing pharmaceutical treatment continues only under the in-house doctors. `docs/handbook/protocols.md`, `docs/handbook/faqs.md`
 - Tea and coffee, including the pre-arrival stop: only in `docs/handbook/food.md`.
 - A stay includes the programme and treatments the doctor prescribes, a daily doctor consultation, and diagnostic tests as advised by the doctor. `docs/handbook/property.md`
-- The only timed clinical checkpoint in the day plan is the doctor visit from 12:00 PM to 01:00 PM. The doctor also prescribes which treatments fill the morning and afternoon slots, and the diet at each meal. `docs/handbook/stay.md`
+- The timed clinical checkpoints in the day plan are the medical progress review from 12:00 PM to 01:00 PM and the night guest wellness check from 08:00 PM to 09:00 PM, both in the guest room. The doctor also prescribes which treatments fill the morning and afternoon slots, and the diet at each meal. `docs/handbook/stay.md`
 - Clinical departments include Lab, Nursing, Consultation, and Therapy, owned by the Medical Director. `docs/handbook/contacts.md`
 - The approach depends on prescribed diets, structured routines, little outside disruption, and continuous monitoring. The handbook does not define what is monitored. `docs/handbook/about.md`
 - Longevity includes "a measurable reassessment of what to continue at home". The measures are not named. `docs/handbook/programmes.md`
@@ -197,7 +197,7 @@ The first edition is meant to cover the past 3 months of clinical data. The hand
 **Found in handbook**
 
 - Online follow-up consultations with the doctors are included after a completed programme. Guests update the team on their progress. `docs/handbook/policies.md`
-- The day includes a health talk (06:00 PM to 06:30 PM) and a social gathering (07:00 PM to 07:30 PM). These are routine items, not a feedback process. `docs/handbook/stay.md`
+- The day includes health talks (01:00 PM to 02:00 PM). This is a routine item, not a feedback process. `docs/handbook/stay.md`
 - Corporate programmes mention morale, communication, and connection as what groups typically notice. No review method is described. `docs/handbook/programmes.md`
 - Privacy rules ban discussing a guest's condition or presence with anyone outside the care team, and ban photos or recordings without consent. A public report cannot use named stories, guest images, or dates that identify someone. `docs/handbook/privacy.md`
 
@@ -298,22 +298,24 @@ The first edition is meant to cover the past 3 months of clinical data. The hand
   - Mind-Body Therapy. Guided practices for stress and emotional balance.
 - A stay also includes a set number of signature therapies per week, chosen by the guest; the names, the kind and the weekly number are in the website's Therapies collection and Tariff terms (`docs/handbook/therapies.md`). Further signature therapies and treatments beyond the prescription cost extra and need a doctor's approval. `docs/handbook/property.md`, `docs/handbook/policies.md`
 - Daily routine items that are not in the therapy table. The doctor still sets treatments and diet. `docs/handbook/stay.md`, `docs/handbook/food.md`
-  - 05:30 AM kriyas
-  - 06:00 AM to 07:00 AM yoga
-  - 07:00 AM herbal juice
-  - 07:00 AM to 08:00 AM reflexology, or mud or grass walking
-  - 08:00 AM herbal drink
-  - 08:00 AM to 11:00 AM morning treatments
-  - 11:00 AM to 12:00 PM lunch
-  - 12:00 PM to 01:00 PM doctor visit
-  - 01:30 PM fruit juice
-  - 02:00 PM to 05:00 PM afternoon treatments
-  - 05:00 PM to 06:00 PM dinner
-  - 06:00 PM to 06:30 PM health talk
-  - 07:00 PM to 07:30 PM social gathering
-  - 07:30 PM vegetable juice
-  - 07:30 PM to 08:00 PM meditation
-  - 09:00 PM sleep
+  - 05:30 AM to 06:00 AM cleansing rituals (kriyas)
+  - 06:00 AM to 07:00 AM yoga & mindful movement
+  - 07:00 AM herbal elixir
+  - 07:00 AM to 07:30 AM nature walk: reflexology path, mud or grass walk, or cycling
+  - 07:30 AM wellness drink
+  - 08:00 AM to 11:00 AM healing therapies, morning session
+  - 11:00 AM to 12:00 PM healing diet (lunch)
+  - 12:00 PM to 01:00 PM medical progress review
+  - 01:00 PM fresh fruit elixir
+  - 01:00 PM to 02:00 PM wellness insights: health talks
+  - 02:00 PM to 05:00 PM healing therapies, afternoon session
+  - 05:00 PM to 06:00 PM healing diet (dinner)
+  - 06:00 PM to 07:00 PM nature walk
+  - 07:00 PM to 07:30 PM free time
+  - 07:30 PM to 08:00 PM guided meditation
+  - 08:00 PM vegetable detox elixir
+  - 08:00 PM to 09:00 PM night guest wellness check
+  - 09:00 PM rest & recovery
 - Meals are 100% vegetarian and plant-based, customised to constitution and condition, and must be followed as prescribed. `docs/handbook/food.md`
 - Skills named only on a doctor's biography, not in the therapy catalogue: hyperbaric oxygen therapy, acupressure, chromo and magneto therapy, sound and vibration therapy (singing bowls). Do not list these as Shantara therapies unless doctors add them. `docs/handbook/team.md`
 
