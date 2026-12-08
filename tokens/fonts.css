@@ -1,7 +1,7 @@
-/* Diodrum Cyrillic — Shantara's single typeface, 6 weights, supplied as TTF */
-@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Extralight.ttf") format("truetype");font-weight:200;font-style:normal;font-display:swap}
-@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
-@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Semibold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+/* Diodrum Cyrillic — Shantara's single typeface, 6 weights, supplied as TTF; WOFF2 (same glyphs, compressed) is served to browsers first */
+@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Extralight.woff2") format("woff2"),url("../assets/fonts/DiodrumCyrillic-Extralight.ttf") format("truetype");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Light.woff2") format("woff2"),url("../assets/fonts/DiodrumCyrillic-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Regular.woff2") format("woff2"),url("../assets/fonts/DiodrumCyrillic-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Medium.woff2") format("woff2"),url("../assets/fonts/DiodrumCyrillic-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Semibold.woff2") format("woff2"),url("../assets/fonts/DiodrumCyrillic-Semibold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Diodrum";src:url("../assets/fonts/DiodrumCyrillic-Bold.woff2") format("woff2"),url("../assets/fonts/DiodrumCyrillic-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
