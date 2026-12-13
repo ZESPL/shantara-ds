@@ -64,10 +64,11 @@ Preferred characteristics:
 - Concise.
 - Focused on the community, institution or beneficiaries.
 
-Do not automatically include Shantara in the headline.
+Name Shantara in the headline only by its actual role (sponsor, supporter, facilitator or participant), next to the initiative it supports. The initiative stays the subject; never make Shantara the protagonist. See section 5 for how the headline, subtitle and summary share the attribution.
 
 Preferred:
 
+- Shantara supports Arivin Thilakkam reading initiative at Chennamangallur school
 - Arivin Thilakkam brings a culture of reading to Chennamangallur school
 - Local students gain access to a new reading initiative
 - Community initiative supports learning in local schools
@@ -78,7 +79,33 @@ Avoid:
 - Shantara makes a difference in education
 - Shantara's commitment to building a better community
 
-## 5. Article structure
+## 5. Brand attribution across headline, subtitle and summary
+
+The headline, subtitle and summary must collectively establish Shantara's relationship with the story. Each has its own job:
+
+| Element | Job |
+| --- | --- |
+| Headline | Establish Shantara's involvement and identify the initiative. |
+| Subtitle | Explain what the initiative does and Shantara's contribution. |
+| Summary | Add an important detail, such as the CEO's participation, the inauguration or the date. |
+
+- Shantara may be identified as the sponsor, supporter, facilitator or participant, depending on its actual role.
+- The CEO or another relevant representative may be mentioned when their participation adds context or significance.
+- Do not force the organisation's name into every sentence.
+- Avoid repeating the same information across all three elements.
+- Use the subtitle to explain the initiative and Shantara's contribution.
+- Use the summary to introduce an additional factual detail or significant participant.
+- Attribution must be factual, natural and proportionate.
+
+Shantara should be visible, but the initiative should remain the story.
+
+Example (Arivin Thilakkam, December 2026):
+
+- **Headline:** Shantara supports Arivin Thilakkam reading initiative at Chennamangallur school
+- **Subtitle:** The Chandrika initiative brings daily newspapers into students' everyday learning, with Shantara sponsoring the programme at the school.
+- **Summary:** Inaugurated by Shantara CEO Nishan Kareem on 9 December 2026, the programme encourages students at Chennamangallur Higher Secondary School to develop a daily reading habit.
+
+## 6. Article structure
 
 Use the following structure where appropriate. Do not force unnecessary sections into short articles.
 
@@ -123,7 +150,7 @@ Use specific, grounded observations rather than generic inspirational statements
 
 A closing section is optional.
 
-## 6. Writing style
+## 7. Writing style
 
 Maintain a language style that is:
 
@@ -140,7 +167,7 @@ Prefer active voice, straightforward sentence construction and meaningful paragr
 
 Avoid unnecessarily sophisticated vocabulary.
 
-## 7. Expressions to avoid
+## 8. Expressions to avoid
 
 Do not default to corporate PR language.
 
@@ -161,7 +188,7 @@ Avoid generic conclusions about humanity, togetherness, wellbeing and making the
 
 Let the facts communicate the significance.
 
-## 8. Factual accuracy
+## 9. Factual accuracy
 
 Never invent or assume:
 
@@ -181,7 +208,7 @@ Distinguish between an initiative's intended objectives and demonstrated outcome
 
 If important information is missing, flag it rather than fabricate details.
 
-## 9. Images and captions
+## 10. Images and captions
 
 Use authentic photographs from the actual event or initiative wherever available.
 
@@ -194,7 +221,7 @@ Captions should:
 
 Avoid promotional captions and unnecessary repetition of the article headline.
 
-## 10. SEO and publishing
+## 11. SEO and publishing
 
 SEO must not compromise editorial quality.
 
@@ -210,7 +237,7 @@ Use location names, initiative names and participating organisations naturally.
 
 Do not insert Shantara repeatedly for keyword density.
 
-## 11. Editorial review
+## 12. Editorial review
 
 Before approving an article, check:
 
@@ -223,8 +250,9 @@ Before approving an article, check:
 7. Is there unnecessary repetition?
 8. Does the conclusion add meaningful information?
 9. Does the article read like a genuine editorial feature rather than a PR release?
+10. Do the headline, subtitle and summary together state Shantara's actual role, each adding something the others do not?
 
-## 12. Editing instructions
+## 13. Editing instructions
 
 When reviewing an existing draft:
 
@@ -244,7 +272,7 @@ Give a clear verdict:
 
 Explain only the changes that materially improve the article.
 
-## 13. Final editorial test
+## 14. Final editorial test
 
 Ask:
 
