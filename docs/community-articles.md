@@ -24,6 +24,7 @@ Follow these principles:
 - Present Shantara's contribution factually and proportionately.
 - Explain the purpose and significance of the initiative.
 - Recognise other organisations, individuals and contributors.
+- Introduce an organisation readers may not know by what it is on first mention ("the Malayalam daily Chandrika").
 - Focus on what happened rather than congratulating the organisation.
 - Maintain an objective, respectful and community-oriented perspective.
 
@@ -102,7 +103,7 @@ Shantara should be visible, but the initiative should remain the story.
 Example (Arivin Thilakkam, December 2026):
 
 - **Headline:** Shantara supports Arivin Thilakkam reading initiative at Chennamangallur school
-- **Subtitle:** The Chandrika initiative brings daily newspapers into students' everyday learning, with Shantara sponsoring the programme at the school.
+- **Subtitle:** This initiative by the Malayalam daily Chandrika brings the newspaper into students' everyday learning, with Shantara sponsoring the programme at the school.
 - **Summary:** Inaugurated by Shantara CEO Nishan Kareem on 9 December 2026, the programme encourages students at Chennamangallur Higher Secondary School to develop a daily reading habit.
 
 ## 6. Article structure
