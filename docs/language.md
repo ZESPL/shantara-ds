@@ -79,6 +79,7 @@ Fixed product nouns: **guest** (never patient, client or customer), **programme*
 | Call to action | Verb and object, no pronoun | Make an Inquiry · Plan a stay · Speak to a doctor |
 | Forms and errors | Noun labels, positive recovery | Full name · Message received. A doctor replies shortly. |
 | Policy | Formal, third person, exact | Shantara retains guest records for the period set by law. Cancellation terms follow the published cancellation policy. |
+| Community or social responsibility article | Understated, factual, editorial; the initiative is the subject ([community articles](community-articles.md)) | Shantara supports Arivin Thilakkam reading initiative at Chennamangallur school |
 | Closing | Quiet, certain | The hilltop holds a rhythm older than the day. Guests leave lighter, clearer and renewed. |
 
 ## Reference lines
