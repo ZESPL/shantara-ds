@@ -113,7 +113,7 @@ URL families are **locale-prefixed for every language, including English**:
 /en/conditions/[condition-slug]   (deferred: no condition detail pages yet)
 ```
 
-Root `/` is the x-default entry and redirects to `/en` (or a remembered enabled locale). Do not force locale by IP. Do not leave `/` and `/en` both indexable. Only a published localized URL is canonical.
+Root `/` is the English home and the x-default entry ([LANG-01](search-visibility/languages.md)); `/en` 301s to it. Do not force locale by IP. Do not leave `/` and `/en` both indexable. Only a published localized URL is canonical.
 
 **Status (shantara.life D-203 to D-216).** There are no condition detail pages for now. Conditions are data: a `conditions` record is `name`, `slug` and `synonyms`, and each programme lists the conditions it is for, in order. They appear as static tags on the programme's catalogue row on `/en/programmes`, under the programme's Who it is for, on `/en/conditions` (a plain A to Z index with a search field, each condition linking to its primary programme; linked from the footer, not the nav), in site search and in the programme's schema (`MedicalCondition` with `possibleTreatment`). The rules below govern condition detail pages when one is built; the slug is already stable.
 
@@ -337,10 +337,10 @@ Arabic is the first language to localise later. When that project starts: enable
 
 ### URLs, slugs, root
 
-Every published URL is locale-prefixed, including English: `/en`, `/en/programmes`, later `/ar/…`.
+Every published URL is locale-prefixed, including English (`/en/programmes`, later `/ar/…`), except the English home, which is the domain root `/`.
 
-- `/` is x-default. It may redirect to `/en` or a remembered **enabled** locale. It is not a second indexable English homepage.
-- No path ends in a slash, including the locale home: `/en/` 301s to `/en`, and every other path drops a trailing slash the same way ([URL-02](search-visibility/urls.md)).
+- `/` is the English home and the x-default entry: indexable, with its own canonical. Google reads the site name only from the root home page, so `/` never redirects ([LANG-01](search-visibility/languages.md)). `/en` and `/en/` 301 to `/`.
+- No path ends in a slash: every other path drops a trailing slash in one 301 ([URL-02](search-visibility/urls.md)).
 - `/ar` and `/ar/` are not published while `ar` is disabled.
 - Do not force locale by IP. `Accept-Language` may **suggest** once; an explicit choice is remembered (`shantara-locale`). The suggestion is never irreversible.
 - Content identity uses stable internal IDs, not translated slugs. Relationships reference IDs. Localized slugs are allowed later; until then English slugs may be reused under the locale prefix (`/ar/programmes/detox`). Document the reuse; do not make identity depend on the slug.

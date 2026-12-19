@@ -120,6 +120,14 @@ if (site) {
     pages++;
     const name = page.slice(site.length + 1);
     const tags = [...html.matchAll(/<(link|meta)\b[^>]*>/gi)].map((m) => ({ tag: m[1].toLowerCase(), ...attrs(m[0]) }));
+    // Site name signals agree (website D-313): application-name and the manifest name match og:site_name.
+    const siteName = tags.find((t) => t.property === "og:site_name")?.content;
+    if (siteName) {
+      const appName = tags.find((t) => (t.name || "").toLowerCase() === "application-name")?.content;
+      if (appName !== siteName) fail(`${name}: application-name "${appName}" does not match og:site_name "${siteName}"`);
+      const manifestName = JSON.parse(readFileSync(file("manifest.webmanifest"), "utf8")).name;
+      if (manifestName !== siteName) fail(`${name}: manifest name "${manifestName}" does not match og:site_name "${siteName}"`);
+    }
     for (const want of EXPECTED) {
       const found = tags.some((t) => Object.entries(want).every(([k, v]) => same(t[k], v, k)));
       if (!found) fail(`${name}: missing ${want.tag} ${want.rel || want.name} ${want.href || want.media}`);

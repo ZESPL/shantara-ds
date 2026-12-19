@@ -12,7 +12,6 @@ function ContactScreen({ onNavigate }) {
   const P = window.PageSlot;
   const L = window.ShantaraLocales;
   const c = window.siteContact();
-  const home = L ? L.kitHash(window.ShantaraI18n.currentLocaleCode(), "home") : "#/en/";
   const trackContact = (method, where) => L && L.track("contact_click", { contact_method: method, page_type: "contact", cta_location: where });
   const linkStyle = { display: "inline-flex", alignItems: "center", gap: "var(--space-3)", minHeight: "var(--tap-min)", font: "var(--type-body)", fontVariantNumeric: "tabular-nums", color: "var(--text-primary)" };
   return (
@@ -20,7 +19,6 @@ function ContactScreen({ onNavigate }) {
       <P id="contact/hero">
         <HeroStatement
           tall={false}
-          breadcrumbs={<Breadcrumbs items={[{ label: t("Home"), href: home }, t("Contact")]} />}
           title={t("How to reach the retreat")}
           sub={t("Address, telephone, email and WhatsApp. To book a consultation, send your details and our team will be in touch.")}
         />

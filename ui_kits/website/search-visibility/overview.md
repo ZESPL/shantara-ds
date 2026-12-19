@@ -2,7 +2,7 @@
 
 Back to the [website skill](../SKILL.md).
 
-Version 1.24. Updated 10 November 2026. Adapted for **shantara.life** from the Zarnik Marketplace checklist "Search and AI Visibility" version 6.2.
+Version 1.25. Updated 19 December 2026. Adapted for **shantara.life** from the Zarnik Marketplace checklist "Search and AI Visibility" version 6.2.
 
 This is the checkable rule list for search engines, AI answer engines (ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews), AI browsing agents and accessibility on Shantara's public website. The reasoning and the locked decisions stay in [skill-technical.md](../skill-technical.md), [skill-ia.md](../skill-ia.md), [SKILL.md §15](../SKILL.md#section-15) and [skill-stack.md](../skill-stack.md). These files turn them into rules with IDs and checks. They do not replace them.
 
@@ -32,7 +32,7 @@ Recorded on 25 September 2026 and 23 October 2026. The rules below already follo
 | Google Business Profile | Shantara has its own profile, linked only to Shantara. It is not merged with, or managed as part of, the Hygiene Nature Cure Hospital listing. |
 | Page size | Every page's HTML stays below 2 MB. |
 | FAQ rich results | Google removed FAQ rich results in May 2026. `FAQPage` markup brings no Google benefit. |
-| Trailing slash | No page URL ends in a slash, including the locale home: `/en`, not `/en/`. Decided 23 October 2026. |
+| Trailing slash | No page URL ends in a slash. The English home is the domain root `/`; `/en` and `/en/` 301 to it. Decided 23 October 2026; home changed 19 December 2026 (LANG-01). |
 | Sitemap index | `/sitemap.xml`. `/sitemap-index.xml` 301s to it. The video sitemap is listed in the index only. Decided 23 October 2026. |
 | Organisation graph | The full organisation graph (the clinic, its parent hospital, and the doctors' and leaders' `Person` nodes) is on every page. Decided 23 October 2026. |
 | Programme type | `["Service", "MedicalTherapy"]`. Shantara practises clinical naturopathy, and `relevantSpecialty` is valid only on `MedicalTherapy`. Decided 23 October 2026. |
@@ -58,7 +58,7 @@ Recorded on 25 September 2026 and 23 October 2026. The rules below already follo
 | [URLs (URL)](urls.md) | URL-01 to URL-06 | Slugs, trailing slashes, canonicals, real 404s, Journal pagination, internal links |
 | [Redirects and retired pages (REDIR)](redirects.md) | REDIR-01 to REDIR-05 | Slug-change redirects, single-hop 301s, host clean-up, query strings, retired pages |
 | [Migration from the current site (MIG)](migration.md) | MIG-01 to MIG-05 | Crawl of the old site, legacy redirects, top pages, external listings, post-launch checks |
-| [Pages (PAGE)](pages.md) | PAGE-01 to PAGE-08 | Titles and descriptions, breadcrumbs, orphan pages, internal-only facts, original copy, trust pages |
+| [Pages (PAGE)](pages.md) | PAGE-01 to PAGE-09 | Titles and descriptions, breadcrumbs, orphan pages, internal-only facts, original copy, trust pages, `data-nosnippet` |
 | [Medical content (MED)](medical.md) | MED-01 to MED-05 | Reviewer attribution, sources, claim words in metadata, testimonials, honest dates |
 | [Rates (RATE)](rates.md) | RATE-01 to RATE-05 | Rates only on the per-currency tariff pages, currency labels, the `/en/tariff` redirect, Offer schema, no rate-sheet internals |
 | [Structured data (SCHEMA)](schema.md) | SCHEMA-01 to SCHEMA-16 | JSON-LD graph, `@id` values, MedicalClinic, page nodes, doctors, programmes, articles, FAQ, VideoObject, schema map |
@@ -74,6 +74,7 @@ Recorded on 25 September 2026 and 23 October 2026. The rules below already follo
 
 ## Change log
 
+- **1.25, 19 December 2026.** Adopted from the website's D-313 and D-314. LANG-01, URL-02 and REDIR-03: the English home is the domain root `/`, indexable with its own canonical, and `/en` and `/en/` 301 to it, because Google reads the site name only from the root home page. Every other page keeps its `/en/…` URL. PAGE-02 and SCHEMA-07: no trail starts with Home, and a one-item trail has no breadcrumb and no `BreadcrumbList`. PAGE-09 (new): repeated blocks carry `data-nosnippet`. skill-technical.md: `application-name` and the manifest `name` are the frozen public name. skill-icons.md: the manifest `start_url` is `/`.
 - **1.24, 10 November 2026.** RATE-02, adopted from the website's D-79: the currency is named once per money column, in its title in brackets, not in each cell; every amount shows two decimal places.
 - **1.23, 10 November 2026.** Tariff pages, adopted from the website's D-62 to D-73. The tariff is one page per currency at `/en/tariff/{code}`; `/en/tariff` is a redirect by cookie, then country, then the default (RATE-03 changed); RATE-01's check matches codes, symbols and `Offer` nodes outside `/en/tariff/*`, not bare figures, and skips the `llms.txt` links to each currency's Markdown twin; RATE-04 Offers are per room and occupancy. DATA-04 and skill-content.md list the renamed Site settings stay fields, the ages and `paymentAccepted`. skill-content.md, skill-ia.md and skill-structure.md describe the Tariffs, Room Categories, Supplements and Therapies collections and the Tariff terms singleton; validity dates are dropped.
 - **1.22, 9 November 2026.** Adopted from the website's D-222. The photo ClosingCTA's title is set at the H1 size, like a hero's title. No schema or URL change.

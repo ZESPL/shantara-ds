@@ -265,7 +265,7 @@ Prefer:
 /en/programmes/weight-management
 ```
 
-Every language uses the same families under its prefix (`/ar/conditions/diabetes` when that page is published). Root `/` is not an indexable duplicate of `/en`. Until localized slugs exist, English slugs may be reused under another prefix. Identity is the internal ID, not the slug.
+Every language uses the same families under its prefix (`/ar/conditions/diabetes` when that page is published). Root `/` is the English home; `/en` 301s to it, so the two are never duplicates. Until localized slugs exist, English slugs may be reused under another prefix. Identity is the internal ID, not the slug.
 
 Avoid unnecessary hierarchy and keyword repetition.
 

@@ -2,7 +2,7 @@ The **editorial** hero: words lead, no full photograph (deck slide 2). A large L
 
 ```jsx
 <HeroStatement
-  breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "/en/" }, "Conditions"]} />}
+  breadcrumbs={<Breadcrumbs items={[{ label: "Programmes", href: "/en/programmes" }, "Detox"]} />}
   title="Conditions we commonly see"
   sub="Our doctors see guests with a range of long-standing conditions. Programmes are planned after consultation and assessment."
   meta={["Reviewed by Dr. Bahja Janu, Medical Director", "Updated August 2026"]}

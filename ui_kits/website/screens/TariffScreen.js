@@ -39,7 +39,6 @@ function TariffScreen({ onNavigate }) {
   const { Button, Breadcrumbs, HeroFullBleed, Section, SpecTable, Statement, PlainList, TileGrid, Tile, Media, TextLink } = window.ShantaraDesignSystem_45bbe4;
   const P = window.PageSlot;
   const L = window.ShantaraLocales;
-  const home = L ? L.kitHash(window.ShantaraI18n.currentLocaleCode(), "home") : "#/en/";
   const cancellation = L ? L.kitHash(window.ShantaraI18n.currentLocaleCode(), "cancellation") : "#/en/cancellation";
   const therapies = L ? L.kitHash(window.ShantaraI18n.currentLocaleCode(), "therapies") : "#/en/therapies";
   /* Production: one link per Tariffs entry, in `order`, the current one marked aria-current.
@@ -58,7 +57,6 @@ function TariffScreen({ onNavigate }) {
           height="tall"
           src={window.photoSrc("room-bedroom-desk-balcony-view")}
           alt={t("A bedroom with a desk and a balcony view")}
-          breadcrumbs={<Breadcrumbs items={[{ label: t("Home"), href: home }, t("Tariff")]} />}
           title={t("All-inclusive rates for residential naturopathy programmes") + " · —"}
           sub={t("Rates cover accommodation, diet therapy, prescribed naturopathy treatments and daily physician consultations.")}
         />
