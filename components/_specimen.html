@@ -97,7 +97,7 @@
       const Label = ({ children }) => <p style={{ margin: 0, padding: "10px var(--layout-gutter)", font: "var(--type-caption)", letterSpacing: "var(--tracking-wide)", color: "var(--text-muted)", background: "var(--surface-page)", borderBlock: "1px dashed var(--border-subtle)" }}>{children}</p>;
       switch (name) {
         case "HeroStatement": return <><Label><b>policy page</b> · the same hero as editorial pages (no utility variant), "Updated" in meta</Label>
-          <HeroStatement breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "#" }, "Privacy policy"]} />} title="Privacy policy" sub="How we collect, use and protect the details you share with us." meta={["Updated 20 August 2026"]} /></>;
+          <HeroStatement title="Privacy policy" sub="How we collect, use and protect the details you share with us." meta={["Updated 20 August 2026"]} /></>;
         case "HeroSplit": return <><Label><b>video</b> · a short muted loop in place of the photograph (poster only here: no R2 host in the design system)</Label>
           <HeroSplit video={{ poster: P + "water-wall.jpg", title: "The water wall" }} breadcrumbs={<Breadcrumbs items={[{ label: "Therapies", href: "#" }, "Hydrotherapy"]} />} title="Hydrotherapy" meta={["Water", "Prescribed after assessment"]} sub="Water at controlled temperatures to support circulation." actions={<Button size="lg">Make an Inquiry</Button>} /></>;
         case "SplitSection": return <><Label><b>stack</b> + <b>id</b> · text above the photograph at every width; the anchor clears the sticky header</Label>
@@ -537,7 +537,7 @@
               meta={["Kozhikode, Keralam"]} />
             <HeroFullBleed height="tall"
               src={P + "room-premium.jpg"} alt="A room with a balcony over the valley"
-              breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "#" }, { label: "Experience", href: "#" }, "Rooms"]} />}
+              breadcrumbs={<Breadcrumbs items={[{ label: "Experience", href: "#" }, "Rooms"]} />}
               title="Rooms that look out over the valley"
               sub="Five room categories, each a residential stay planned around your programme."
               actions={<Button size="lg">Make an Inquiry</Button>} />
@@ -562,13 +562,12 @@
         case "HeroStatement":
           return <>
             <HeroStatement
-              breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "#" }, "Conditions"]} />}
+              breadcrumbs={<Breadcrumbs items={[{ label: "Programmes", href: "#" }, "Detox"]} />}
               title="Conditions we commonly see"
               sub="Our doctors see guests with a range of long-standing conditions. Programmes are planned after consultation and assessment."
               actions={<Button size="lg">Make an Inquiry</Button>}
               meta={["Reviewed by Dr. Bahja Janu, Medical Director", "Updated August 2026"]} />
             <HeroStatement ground="stone" tall={false}
-              breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "#" }, "About"]} />}
               title="A doctor-led naturopathy retreat in Keralam"
               sub="Shantara is a doctor-led naturopathy retreat on a hilltop above the Chennamangallur valley."
               src={P + "courtyard.jpg"} alt="The courtyard" ratio="4:3"

@@ -15,7 +15,7 @@ Full-screen photographic hero with the statement bottom-left inside a scrim and 
 {/* Any other page: height="tall" and breadcrumbs */}
 <HeroFullBleed height="tall"
   src="/assets/photos/room-premium.jpg" alt="A room with a balcony over the valley"
-  breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "/en/" }, { label: "Experience", href: "/en/experience" }, "Rooms"]} />}
+  breadcrumbs={<Breadcrumbs items={[{ label: "Experience", href: "/en/experience" }, "Rooms"]} />}
   title="Rooms that look out over the valley"
   sub="Five room categories, each a residential stay planned around your programme."
   actions={<Button size="lg">Make an Inquiry</Button>}

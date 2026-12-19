@@ -72,7 +72,7 @@ src/
     islands/     only what must hydrate: Accordion, Dialog, Gallery, MobileNav, Video
   layouts/       BaseLayout.astro, ArticleLayout.astro, PolicyLayout.astro
   pages/
-    index.astro                  ← redirects to /en/ (root is never an indexable duplicate)
+    index.astro                  ← the English home at `/` (renders [locale]/index.astro; LANG-01)
     [locale]/                    ← see the route table; nothing else may sit beside it
     open-graph/[...route].ts     ← share images, built from lib/seo/pages.ts (skill-og-images.md)
 
@@ -216,7 +216,7 @@ Set these in Netlify. `.env.example` lists the names with no values.
 
 `scripts/check-routes.mjs` and `scripts/check-content.ts` run in GitHub Actions next to Astro Check. `check-content.ts` imports `keystatic.config.ts`, so it runs on Node 24, which runs TypeScript files directly.
 
-- **Locale route invariant.** No public page may sit directly under `src/pages/` except `index.astro`, the root redirect. Every public route lives beneath `src/pages/[locale]/`. Any other `.astro`, `.md` or `.mdx` file, or any other route directory, directly beneath `src/pages/` fails the build. The one exception is `src/pages/open-graph/`, which may hold only `[...route].ts`: it builds share images, not pages.
+- **Locale route invariant.** No public page may sit directly under `src/pages/` except `index.astro`, the English home at `/`. Every public route lives beneath `src/pages/[locale]/`. Any other `.astro`, `.md` or `.mdx` file, or any other route directory, directly beneath `src/pages/` fails the build. The one exception is `src/pages/open-graph/`, which may hold only `[...route].ts`: it builds share images, not pages.
 - **Share images.** `scripts/check-og.mjs` runs after `astro build` ([skill-og-images.md § 10](skill-og-images.md#10-checks)).
 - **Route guard.** The build fails if `src/pages/[locale]/` contains a `therapies/`, `rooms/`, `our-doctors/`, `insights/` or `doctors/` folder. It also fails if `src/content/pages/` or `src/content.config.ts` exists.
 - **Doctor profiles.** No doctor has a page: `PROFILE_PAGES` holds only the founder (website D-223). `doctors` holds no `pa-kareem` entry; the founder's record is `leadership/en/pa-kareem`, and no `doctor` or `medical reviewer` reference may point to it.

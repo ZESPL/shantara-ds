@@ -23,7 +23,6 @@ function ProfileScreen({ onNavigate, d, pageType }) {
   const P = window.PageSlot;
   const L = window.ShantaraLocales;
   const locale = window.ShantaraI18n.currentLocaleCode();
-  const home = L ? L.kitHash(locale, "home") : "#/en/";
   const about = L ? L.kitHash(locale, "about") : "#/en/about";
   const when = (value) => doctorMediaDate(value, locale);
   const groups = d ? [
@@ -51,7 +50,7 @@ function ProfileScreen({ onNavigate, d, pageType }) {
     <main>
       <P id={pageType + "/profile"}>
         <Section>
-          <Breadcrumbs items={[{ label: t("Home"), href: home }, { label: t("About"), href: about }, d.full_name]} />
+          <Breadcrumbs items={[{ label: t("About"), href: about }, d.full_name]} />
           <PortraitFrame
             src={d.photo_profile ? window.photoSrc(d.photo_profile) : undefined}
             name={d.full_name}

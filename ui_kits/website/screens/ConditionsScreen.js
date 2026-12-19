@@ -37,7 +37,6 @@ function ConditionsScreen() {
   const P = window.PageSlot;
   const L = window.ShantaraLocales;
   const locale = window.ShantaraI18n.currentLocaleCode();
-  const home = L ? L.kitHash(locale, "home") : "#/en/";
   const detail = L ? L.kitHash(locale, "programme") : undefined;
   const groups = conditionLetters().map(([letter, items]) => ({
     label: letter,
@@ -49,7 +48,6 @@ function ConditionsScreen() {
       <P id="conditions/hero">
         <HeroStatement
           tall={false}
-          breadcrumbs={<Breadcrumbs items={[{ label: t("Home"), href: home }, t("Conditions")]} />}
           title={t("Conditions")}
           sub={t("Each condition leads to the programme that lists it. Where more than one programme lists a condition, the doctor recommends one after assessment.")}
         />

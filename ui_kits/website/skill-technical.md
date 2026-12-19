@@ -136,13 +136,13 @@ The checkable version of this section and the schema section, with rule IDs, pri
 
 Support: unique SEO title; meta description; **self-referencing** canonical URL for that locale; Open Graph title; Open Graph description; Open Graph image; index/noindex setting; correct H1; crawlable internal links in the current locale; `hreflang` alternates only for published equivalents, plus `x-default`.
 
-Do not canonicalize a translation to English. Do not emit `hreflang` for a locale or page that is not published. Root `/` must not compete with `/en` as an indexable English document.
+Do not canonicalize a translation to English. Do not emit `hreflang` for a locale or page that is not published. Root `/` is the English home; `/en` 301s to it, so the two never compete (LANG-01).
 
 ### Global site identity (titles and Open Graph)
 
 Frozen public Organization / NAP name: **Shantara Naturopathy Retreat**.
 
-- Use that string for `og:site_name`, the title template’s brand text, and Organization schema `name`.
+- Use that string for `og:site_name`, the title template’s brand text, Organization and WebSite schema `name`, the `<meta name="application-name">` tag and the web manifest `name` (`short_name` stays "Shantara"). Google picks the site name from these signals on the root home page, so they must all agree; the website's `check-icons.mjs` fails when `application-name` or the manifest name differs from `og:site_name`.
 - Do **not** use **Shantara Life Naturopathy** (or “Shantara Life”) in titles, `og:site_name`, schema `name`, or other global metadata.
 - The document `<title>` is one template. A page supplies only its own segment. The separator, and the brand pretext or posttext, are constants in that template. `lib/seo/meta.ts` is the only code that applies them. Do not write the separator or the brand text in a page, a content record, or a share-image generator.
 - Store the three constants with that locale’s global SEO defaults in `site/{locale}.json`: the separator, the brand text, and the position (`before` or `after`). Changing the separator or the brand text means changing that record. `PageMeta.title` stays the page segment, with no brand text.

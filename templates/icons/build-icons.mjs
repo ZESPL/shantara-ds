@@ -89,9 +89,9 @@ ico.writeUInt32LE(22, 18); // offset of the PNG
 writeFileSync(join(out, "favicon.ico"), Buffer.concat([ico, png32]));
 
 const manifest = {
-  name: "Shantara",
+  name: "Shantara Naturopathy Retreat",
   short_name: "Shantara",
-  start_url: "/en",
+  start_url: "/",
   scope: "/",
   display: "browser",
   background_color: GROUND,

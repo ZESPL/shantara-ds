@@ -10,7 +10,6 @@ function ProgrammesScreen({ onNavigate }) {
   const L = window.ShantaraLocales;
   const locale = window.ShantaraI18n.currentLocaleCode();
   const C = window.ShantaraContent;
-  const home = L ? L.kitHash(locale, "home") : "#/en/";
   const detail = L ? L.kitHash(locale, "programme") : undefined;
   const conditions = new Map((C.conditions || []).map((c) => [c.id, c.name]));
   const programs = (C.programs || [])
@@ -24,7 +23,6 @@ function ProgrammesScreen({ onNavigate }) {
         <HeroFullBleed
           src={window.photoSrc("lobby-double-height-valley-guest")}
           alt={t("The double-height lobby, with a guest standing at a window looking out at forested hills")}
-          breadcrumbs={<Breadcrumbs items={[{ label: t("Home"), href: home }, t("Programmes")]} />}
           title={t("Programmes")}
           sub={t("Residential programmes for blood sugar, weight, pain, digestion, hormones, the heart, breathing, skin and stress.")}
         />

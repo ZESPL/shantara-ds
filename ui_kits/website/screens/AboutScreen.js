@@ -23,12 +23,10 @@ function AboutScreen({ onNavigate }) {
   const { Breadcrumbs, HeroStatement, Section, PeopleRow, SplitSection, Statement, TextLink, ClosingCTA, Button } = window.ShantaraDesignSystem_45bbe4;
   const P = window.PageSlot;
   const L = window.ShantaraLocales;
-  const home = L ? L.kitHash(window.ShantaraI18n.currentLocaleCode(), "home") : "#/en/";
   return (
     <main>
       <P id="about/hero">
         <HeroStatement
-          breadcrumbs={<Breadcrumbs items={[{ label: t("Home"), href: home }, t("About")]} />}
           title={t("About Shantara")}
           sub={t("Shantara is a doctor-led naturopathy retreat on a hilltop above the Chennamangallur valley.")}
           src={window.photoSrc("lobby")}
