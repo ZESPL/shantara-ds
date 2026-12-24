@@ -76,6 +76,10 @@ Properties: `contact_method` (`whatsapp` | `phone` | `email`); `page_type`; `cta
 
 Only implement if a clear business question exists: `video_start`; `video_complete`.
 
+`content_read`: a visitor reached 75% of a Journal article's or programme page's main content, sent once per page view. Properties: `page_type` (`article` | `programme`); `percent` (`75`); `locale` (added centrally). It answers which articles and programmes are read through, which a native scroll event does not separate by page type.
+
+Every OpenPanel event, page views included, carries `page_type` as a global property (from the page's `<html data-page-type>`), so reports group pages by kind without listing paths.
+
 Avoid tracking every FAQ open, menu open, card hover, image click, navigation click, or doctor card click.
 
 Page paths and standard analytics already answer many of these questions.
@@ -87,6 +91,14 @@ OpenPanel receives every keyed field on the event, except health information and
 `profileId` is the email. When email is absent, `profileId` is the phone. Map `full_name` or `name` to `firstName`. Set `email` and `phone` as profile traits. Put the keyed fields on `properties`.
 
 Do not send name, email, or phone to GA4. Do not send consultation free text or written answers to GA4. GA4 receives the event properties listed above (`form_id`, `page_type`, `source_page`, `locale`, and the rest of each event's list).
+
+### Consent
+
+OpenPanel is self-hosted, sets no cookies and stores nothing in the browser; its visitor ID is made on the server and changes daily. It therefore runs for every visitor, before and regardless of the cookie choice, so visits and enquiries are counted in full. Without analytics consent, OpenPanel receives only what GA4 would (no form answers, no form reference) and no `identify` call.
+
+GA4, Google Ads and the Meta Pixel load only after the matching consent (analytics or marketing), with Google Consent Mode v2 defaults set to denied before any tag loads.
+
+The privacy policy's cookie table lists OpenPanel as cookie-free visit counting under legitimate interest, and the cookie dialog's Analytics text names only GA4 as consent-based.
 
 Never send to OpenPanel or GA4: diagnosis; symptoms; medication; medical history; other health information; the Ask the Doctor question text.
 
