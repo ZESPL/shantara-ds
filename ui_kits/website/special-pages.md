@@ -9,3 +9,4 @@ Do not build a kit sample or a mockup. The page is specified here. Production us
 ## Pages
 
 - [Hosted visits](special-pages/hosted-stays.md): `/en/hosted-stays`
+- [Links page](special-pages/links.md): `/links`. The exception to the rule above: it is `noindex`, outside the sitemap and has no locale prefix, because it only repeats links to other pages.

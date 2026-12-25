@@ -203,6 +203,8 @@ Traditional blog articles may continue to exist, but do not make generic blog pr
 - Contact (`/en/contact`)
 - Hosted visits (`/en/hosted-stays`): a special page. Specified in [special-pages/hosted-stays.md](special-pages/hosted-stays.md). Indexable. Not linked from the guest journey. No kit sample.
 - Frequently asked questions (`/en/faq`, grouped by category)
+- Links page (`/links`): a special page for social bios and QR codes. Specified in [special-pages/links.md](special-pages/links.md). Not indexable, no locale prefix, no header or footer. No kit sample.
+- Profile shortcuts (`/instagram`, `/facebook`, `/youtube`, `/linkedin`, `/whatsapp`, `/maps`): redirects to Shantara's profiles, not pages ([REDIR-06](search-visibility/redirects.md)).
 
 The pages below are top-level. Each one is published only at its locale-prefixed URL, for example `/en/house-rules`. An unprefixed path is not a route. Do not add them to the five-item header. Footer linking is [PAGE-08](search-visibility/pages.md).
 

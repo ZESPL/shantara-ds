@@ -151,7 +151,7 @@ If a layout is not in this table, add a row here rather than inventing widths on
 
 - Add `<link rel="preload">` for the hero when it already has `fetchpriority="high"`. A preload cannot follow the AVIF or WebP choice inside `<picture>`, so the browser can download the hero twice.
 - Lazy-load the hero (IMG-02).
-- Round a photograph's corners (`--radius-media` is 0).
+- Round a photograph's corners (`--radius-media` is 0). One exception: the round story covers on the links page ([special-pages/links.md](special-pages/links.md)).
 - Put text that matters into an image (PAGE-07).
 
 ## 5. Share images

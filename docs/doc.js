@@ -205,6 +205,7 @@
     "skill-qa.md": "website-qa.html",
     "special-pages.md": "website-special-pages.html",
     "hosted-stays.md": "website-special-pages-hosted-visits.html",
+    "links.md": "website-special-pages-links.html",
     "SKILL.md": "website-skill.html",
     "README.md": "website-kit.html",
     "icp.md": "icp.html",
