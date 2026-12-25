@@ -217,6 +217,7 @@
         "docs/website-stack.html", "docs/website-structure.html", "docs/website-images.html", "docs/website-og-images.html", "ui_kits/website/icons.card.html", "docs/website-icons.html", "docs/website-premium.html",
         { path: "docs/website-special-pages.html", prefix: "docs/website-special-pages-", children: [
           "docs/website-special-pages-hosted-visits.html",
+          "docs/website-special-pages-links.html",
         ] },
         "docs/website-qa.html",
       ] },

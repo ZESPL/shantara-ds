@@ -78,6 +78,8 @@ Only implement if a clear business question exists: `video_start`; `video_comple
 
 `content_read`: a visitor reached 75% of a Journal article's or programme page's main content, sent once per page view. Properties: `page_type` (`article` | `programme`); `percent` (`75`); `locale` (added centrally). It answers which articles and programmes are read through, which a native scroll event does not separate by page type.
 
+`story_open`: a visitor opened a photo story on the links page ([special-pages/links.md](special-pages/links.md)). Properties: `content_name` (the story title); `page_type` (`links`); `locale` (added centrally). It answers which stories are opened.
+
 Every OpenPanel event, page views included, carries `page_type` as a global property (from the page's `<html data-page-type>`), so reports group pages by kind without listing paths.
 
 Avoid tracking every FAQ open, menu open, card hover, image click, navigation click, or doctor card click.
@@ -97,6 +99,8 @@ Do not send name, email, or phone to GA4. Do not send consultation free text or 
 OpenPanel is self-hosted, sets no cookies and stores nothing in the browser; its visitor ID is made on the server and changes daily. It therefore runs for every visitor, before and regardless of the cookie choice, so visits and enquiries are counted in full. Without analytics consent, OpenPanel receives only what GA4 would (no form answers, no form reference) and no `identify` call.
 
 GA4, Google Ads and the Meta Pixel load only after the matching consent (analytics or marketing), with Google Consent Mode v2 defaults set to denied before any tag loads.
+
+The links page (`/links`) shows no consent banner. A visitor with no stored choice stays without consent there, so only OpenPanel runs; the banner shows on the next page.
 
 The privacy policy's cookie table lists OpenPanel as cookie-free visit counting under legitimate interest, and the cookie dialog's Analytics text names only GA4 as consent-based.
 

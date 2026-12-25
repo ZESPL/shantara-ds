@@ -126,7 +126,7 @@ Dark grounds re-point the ink tokens. Inside `himalaya`, `pine` and `photo` the 
 
 ### Shape
 
-- Photographs are square-cut (`--radius-media: 0`). No rounded images anywhere on the website.
+- Photographs are square-cut (`--radius-media: 0`). No rounded images anywhere on the website, except the round story covers on the links page ([special-pages/links.md](special-pages/links.md)).
 - Buttons and inputs are near-square (`--radius-control` / `--radius-input`: 2px).
 - `--radius-card` (4px) is for forms and dialogs only.
 - Pills survive only on small chips (`Tag`, `Badge`).
